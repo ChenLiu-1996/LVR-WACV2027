@@ -1051,6 +1051,28 @@
                 LVR will be a half-day, in-person workshop at WACV 2027 on the afternoon of January 5, 2027.
                 Room: Fuchsia / Gardenia.
             </p>
+            <style>
+                #schedule .agenda-scroll {
+                    overflow-x: auto;
+                }
+
+                #schedule th:nth-child(1),
+                #schedule td:nth-child(1),
+                #schedule th:nth-child(2),
+                #schedule td:nth-child(2),
+                #schedule th:nth-child(3),
+                #schedule td:nth-child(3),
+                #schedule th:nth-child(6),
+                #schedule td:nth-child(6) {
+                    white-space: nowrap;
+                    width: 1%;
+                }
+
+                #schedule table {
+                    min-width: 800px;
+                }
+            </style>
+            <div class="agenda-scroll" role="region" aria-label="Workshop agenda" tabindex="0">
             <table>
                 <thead>
                     <tr>
@@ -1145,6 +1167,7 @@
                     </tr>
                 </tbody>
             </table>
+            </div>
         </section>
 
         <section id="organizers">
